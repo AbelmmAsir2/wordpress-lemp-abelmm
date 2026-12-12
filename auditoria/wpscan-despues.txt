@@ -1,0 +1,142 @@
+[+] URL: https://localhost:8443/ [::1]
+[+] Started: Sat Dec 12 12:33:24 2026
+
+Interesting Finding(s):
+
+[+] Headers
+ | Interesting Entries:
+ |  - server: nginx
+ |  - referrer-policy: strict-origin-when-cross-origin
+ | Found By: Headers (Passive Detection)
+ | Confidence: 100%
+
+[+] robots.txt found: https://localhost:8443/robots.txt
+ | Interesting Entries:
+ |  - /wp-admin/
+ |  - /wp-admin/admin-ajax.php
+ | Found By: Robots Txt (Aggressive Detection)
+ | Confidence: 100%
+
+[+] This site has 'Must Use Plugins': https://localhost:8443/wp-content/mu-plugins/
+ | Found By: Direct Access (Aggressive Detection)
+ | Confidence: 80%
+ | Reference: http://codex.wordpress.org/Must_Use_Plugins
+
+[i] The WordPress version could not be detected.
+
+[+] WordPress theme in use: astra
+ | Location: https://localhost:8443/wp-content/themes/astra/
+ | Latest Version: 4.14.3 (up to date)
+ | Last Updated: 2026-11-12T00:00:00.000Z
+ | Style URL: https://localhost:8443/wp-content/themes/astra/style.css
+ | Style Name: Astra
+ | Style URI: https://wpastra.com/
+ | Description: The Astra WordPress theme is lightning-fast and highly customizable. It has over 1 million downloads...
+ | Author: Brainstorm Force
+ | Author URI: https://wpastra.com/about/?utm_source=theme_preview&utm_medium=author_link&utm_campaign=astra_theme
+ |
+ | Found By: Urls In Homepage (Passive Detection)
+ | Confirmed By: Urls In 404 Page (Passive Detection)
+ |
+ | Version: 4.14.4 (80% confidence)
+ | Found By: Style (Passive Detection)
+ |  - https://localhost:8443/wp-content/themes/astra/style.css, Match: 'Version: 4.14.4'
+
+
+[i] Plugin(s) Identified:
+
+[+] *
+ | Location: https://localhost:8443/wp-content/plugins/*/
+ |
+ | Found By: Urls In Homepage (Passive Detection)
+ | Confirmed By: Urls In 404 Page (Passive Detection)
+ |
+ | The version could not be determined.
+
+[+] easy-table-of-contents
+ | Location: https://localhost:8443/wp-content/plugins/easy-table-of-contents/
+ | Latest Version: 2.0.91 (up to date)
+ | Last Updated: 2026-11-24T09:24:00.000Z
+ |
+ | Found By: Urls In Homepage (Passive Detection)
+ | Confirmed By: Known Locations (Aggressive Detection)
+ |  - https://localhost:8443/wp-content/plugins/easy-table-of-contents/, status: 403
+ |
+ | Version: 2.0.91 (20% confidence)
+ | Found By: Query Parameter (Passive Detection)
+ |  - https://localhost:8443/wp-content/plugins/easy-table-of-contents/assets/css/screen.min.css?ver=2.0.91
+ |  - https://localhost:8443/wp-content/plugins/easy-table-of-contents/assets/js/front.min.js?ver=2.0.91-1797078613
+
+[+] limit-login-attempts-reloaded
+ | Location: https://localhost:8443/wp-content/plugins/limit-login-attempts-reloaded/
+ | Latest Version: 3.4.13
+ | Last Updated: 2026-12-11T10:48:00.000Z
+ |
+ | Found By: Known Locations (Aggressive Detection)
+ |  - https://localhost:8443/wp-content/plugins/limit-login-attempts-reloaded/, status: 403
+ |
+ | The version could not be determined.
+
+[+] simple-history
+ | Location: https://localhost:8443/wp-content/plugins/simple-history/
+ | Latest Version: 5.38.0
+ | Last Updated: 2026-12-11T17:27:00.000Z
+ |
+ | Found By: Known Locations (Aggressive Detection)
+ |  - https://localhost:8443/wp-content/plugins/simple-history/, status: 200
+ |
+ | The version could not be determined.
+
+
+[i] Theme(s) Identified:
+
+[+] astra
+ | Location: https://localhost:8443/wp-content/themes/astra/
+ | Latest Version: 4.14.3 (up to date)
+ | Last Updated: 2026-11-12T00:00:00.000Z
+ | Style URL: https://localhost:8443/wp-content/themes/astra/style.css
+ | Style Name: Astra
+ | Style URI: https://wpastra.com/
+ | Description: The Astra WordPress theme is lightning-fast and highly customizable. It has over 1 million downloads...
+ | Author: Brainstorm Force
+ | Author URI: https://wpastra.com/about/?utm_source=theme_preview&utm_medium=author_link&utm_campaign=astra_theme
+ |
+ | Found By: Urls In Homepage (Passive Detection)
+ | Confirmed By:
+ |  Urls In 404 Page (Passive Detection)
+ |  Known Locations (Aggressive Detection)
+ |   - https://localhost:8443/wp-content/themes/astra/, status: 200
+ |
+ | Version: 4.14.4 (80% confidence)
+ | Found By: Style (Passive Detection)
+ |  - https://localhost:8443/wp-content/themes/astra/style.css, Match: 'Version: 4.14.4'
+
+
+[i] No Config Backups Found.
+
+
+[i] No DB Exports Found.
+
+
+[i] User(s) Identified:
+
+[+] autor-3
+ | Found By: Author Posts - Author Pattern (Passive Detection)
+
+[+] autor-2
+ | Found By: Author Posts - Author Pattern (Passive Detection)
+
+[+] Diego Ramos
+ | Found By: Rss Generator (Passive Detection)
+ | Confirmed By: Rss Generator (Aggressive Detection)
+
+[!] No WPScan API Token given, as a result vulnerability data has not been output.
+[!] You can get a free API token with 25 daily requests by registering at https://wpscan.com/register
+
+[+] Finished: Sat Dec 12 12:33:47 2026
+[+] Requests Done: 3450
+[+] Cached Requests: 33
+[+] Data Sent: 1.084 MB
+[+] Data Received: 58.762 MB
+[+] Memory used: 335.016 MB
+[+] Elapsed time: 00:00:23

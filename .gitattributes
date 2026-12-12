@@ -1,0 +1,8 @@
+# Fin de línea LF: los scripts se ejecutan en Debian aunque se clonen en Windows
+*.sh         text eol=lf
+.env.example text eol=lf
+Vagrantfile  text eol=lf
+*.md         text eol=lf
+*.txt        text eol=lf
+*.png        binary
+*.jpg        binary

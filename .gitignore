@@ -1,0 +1,8 @@
+# Contiene contraseñas reales: nunca se sube al repositorio
+.env
+# Estado local de Vagrant
+.vagrant/
+# Claves y certificados
+*.key
+*.pem
+*.crt
