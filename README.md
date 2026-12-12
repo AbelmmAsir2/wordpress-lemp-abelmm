@@ -40,10 +40,10 @@ Además de instalar WordPress, el despliegue:
 
 ```text
   ANFITRIÓN                              MÁQUINA VIRTUAL lempAbelMartin (Debian 12)
- ┌────────────────────────┐             ┌───────────────────────────────────────────┐
- │ http://localhost:8080  │────────────▶│ :80   Nginx ── 301 ──▶ https://...:8443   │
+ ┌────────────────────────┐             ┌───────────────────────────────────────────
+ │ http://localhost:8080  │──────────── │ :80   Nginx ── 301 ──▶ https://...:8443  |
  │                        │             │                                           │
- │ https://localhost:8443 │────────────▶│ :443  Nginx (TLS + HTTP/2)                │
+ │ https://localhost:8443 │──────────── │ :443  Nginx (TLS + HTTP/2)                │
  └────────────────────────┘             │          │ socket Unix                    │
                                         │          ▼                                │
                                         │       PHP-FPM 8.2 ── WordPress            │
@@ -443,4 +443,4 @@ WPScan no comprueba todas las medidas. Estas dos las he probado aparte, como se 
 
 **Uso de inteligencia artificial**
 
-- Gemini, 11 de diciembre de 2026: resolución de errores mencionados.
+- Gemini, 11 de diciembre de 2026: resolución de errores mencionados, creación de diagrama visual de la infraestrucura para el readme
