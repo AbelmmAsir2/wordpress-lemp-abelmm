@@ -2,7 +2,6 @@
 
 - **Autor:** Abel Martín Marchena
 - **Curso:** 2.º ASIR, IES Albarregas
-- **Repositorio:** <https://github.com/AbelmmAsir2/wordpress-lemp-abelmm>
 
 ![Portada del sitio](capturas/01-portada.png)
 
